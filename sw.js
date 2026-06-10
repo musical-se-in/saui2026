@@ -1,5 +1,5 @@
 const CACHE_NAME = 'saui-v1';
-const BASE = '/2026사의찬미';
+const BASE = '/saui2026';
 
 // 앱 시작 시 캐시할 파일들
 const PRECACHE_URLS = [
