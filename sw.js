@@ -6,8 +6,8 @@ const PRECACHE_URLS = [
   BASE + '/',
   BASE + '/index.html',
   BASE + '/manifest.json',
-  BASE + '/icon-192.png',
-  BASE + '/icon-512.png',
+  BASE + '/images/app-home.jpeg',
+  BASE + '/images/app-calendar.jpeg',
 ];
 
 // install: 기본 파일 캐시
